@@ -8,14 +8,14 @@ All requests and responses use JSON. The envelope shape, status codes, and `-` m
 
 | Method | Path                | Adapter call                                  | Response                       |
 | ------ | ------------------- | --------------------------------------------- | ------------------------------ |
-| GET    | `/`                 | `getAll(opts, example, index)`                | `200` — list envelope          |
+| GET    | `/`                 | `getList(opts, example, index)`                | `200` — list envelope          |
 | POST   | `/`                 | `post(body)`                                  | `204` — no body                |
-| DELETE | `/`                 | `deleteAllByParams(params)`                   | `200 {processed: N}`           |
+| DELETE | `/`                 | `deleteListByParams(params)`                   | `200 {processed: N}`           |
 | GET    | `/-by-names`        | `getByKeys(keys, fields, opts)`               | `200` — array of items         |
 | DELETE | `/-by-names`        | `deleteByKeys(keys)`                          | `200 {processed: N}`           |
-| PUT    | `/-load`            | `putAll(items)`                               | `200 {processed: N}`           |
-| PUT    | `/-clone`           | `cloneAllByParams(params, mapFn)`             | `200 {processed: N}`           |
-| PUT    | `/-move`            | `moveAllByParams(params, mapFn)`              | `200 {processed: N}`           |
+| PUT    | `/-load`            | `putItems(items)`                               | `200 {processed: N}`           |
+| PUT    | `/-clone`           | `cloneListByParams(params, mapFn)`             | `200 {processed: N}`           |
+| PUT    | `/-move`            | `moveListByParams(params, mapFn)`              | `200 {processed: N}`           |
 | PUT    | `/-clone-by-names`  | `cloneByKeys(keys, mapFn)`                    | `200 {processed: N}`           |
 | PUT    | `/-move-by-names`   | `moveByKeys(keys, mapFn)`                     | `200 {processed: N}`           |
 | GET    | `/:key`             | `getByKey(key, fields, opts)`                 | `200` — item, or `404` on miss |

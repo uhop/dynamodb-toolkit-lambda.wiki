@@ -106,7 +106,7 @@ createLambdaAdapter(adapter, {
     if (!/^[a-z0-9-]+$/.test(raw)) {
       throw Object.assign(new Error('Invalid key format'), {status: 400, code: 'BadKey'});
     }
-    return {[adapter.keyFields[0]]: raw};
+    return {[adapter.keyFields[0].name]: raw};
   }
 });
 

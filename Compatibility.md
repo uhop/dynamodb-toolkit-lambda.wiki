@@ -35,7 +35,7 @@ Unlike [`dynamodb-toolkit-koa`](https://github.com/uhop/dynamodb-toolkit-koa), [
 ```json
 {
   "peerDependencies": {
-    "dynamodb-toolkit": "^3.1.1"
+    "dynamodb-toolkit": "^3.7.0"
   }
 }
 ```
@@ -128,7 +128,7 @@ const adapter = new Adapter<Planet, PlanetKey>({client, table: 'planets', keyFie
 
 const opts: LambdaAdapterOptions<Planet> = {
   mountPath: '/planets',
-  keyFromPath: (raw, a) => ({[a.keyFields[0]]: raw}),
+  keyFromPath: (raw, a) => ({[a.keyFields[0].name]: raw}),
   policy: {defaultLimit: 25, maxLimit: 200}
 };
 export const handler = createLambdaAdapter(adapter, opts);

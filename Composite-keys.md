@@ -3,7 +3,7 @@
 DynamoDB tables often use a partition-key / sort-key combination. The adapter's default `keyFromPath` only handles the single-field case:
 
 ```js
-(raw, adapter) => ({[adapter.keyFields[0]]: raw})
+(raw, adapter) => ({[adapter.keyFields[0].name]: raw})
 ```
 
 For composite keys you supply your own `keyFromPath` that parses the URL `:key` segment into a full key object. This page collects the common patterns.
@@ -54,7 +54,7 @@ keyFromPath: (raw, a) => {
   if (!Number.isFinite(id) || !Number.isInteger(id) || id < 0) {
     throw Object.assign(new Error('Numeric positive integer key expected'), {status: 400});
   }
-  return {[a.keyFields[0]]: id};
+  return {[a.keyFields[0].name]: id};
 }
 ```
 
@@ -67,7 +67,7 @@ keyFromPath: (raw, a) => {
   if (!UUID.test(raw)) {
     throw Object.assign(new Error('UUID expected'), {status: 400, code: 'BadKey'});
   }
-  return {[a.keyFields[0]]: raw};
+  return {[a.keyFields[0].name]: raw};
 }
 ```
 

@@ -1,7 +1,9 @@
-# dynamodb-toolkit-lambda
+# Dashboard
 
-[![NPM version][npm-img]][npm-url]
+[![CI][ci-img]][ci-url] [![NPM version][npm-img]][npm-url]
 
+[ci-img]: https://github.com/uhop/dynamodb-toolkit-lambda/actions/workflows/tests.yml/badge.svg
+[ci-url]: https://github.com/uhop/dynamodb-toolkit-lambda/actions/workflows/tests.yml
 [npm-img]: https://img.shields.io/npm/v/dynamodb-toolkit-lambda.svg
 [npm-url]: https://npmjs.org/package/dynamodb-toolkit-lambda
 

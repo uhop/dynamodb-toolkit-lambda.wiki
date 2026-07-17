@@ -1,5 +1,7 @@
 # Dashboard
 
+> **Superseded (0.4.0, 2026-07-17).** The Lambda adapter now ships inside [`dynamodb-toolkit`](https://github.com/uhop/dynamodb-toolkit) as the `dynamodb-toolkit/lambda` subpath export. This package is a frozen re-export thunk and this wiki is a historical copy of the standalone line — current docs live in the core wiki: [Framework adapters](https://github.com/uhop/dynamodb-toolkit/wiki/Framework-adapters) · [Lambda adapter](https://github.com/uhop/dynamodb-toolkit/wiki/Lambda-adapter). See [Release notes](Release-notes).
+
 [![CI][ci-img]][ci-url] [![NPM version][npm-img]][npm-url]
 
 [ci-img]: https://github.com/uhop/dynamodb-toolkit-lambda/actions/workflows/tests.yml/badge.svg
